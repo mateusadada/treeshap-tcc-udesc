@@ -11,7 +11,8 @@ Esta pasta reúne apenas os artefatos definitivos (tabelas CSV leves e figuras e
 - **`metricas/`** — Relatórios da etapa `03_treinamento_avaliacao.py`:
   - `resumo_desempenho_global_auditado.csv` e `resumo_desempenho_por_classe_auditado.csv`: médias e desvios padrão nos 10 *folds* dos três cenários avaliados.
   - `metricas_10folds_auditadas_brutas.csv` e `historico_selecao_mdi_10folds.csv`: resultados detalhados por partição e estabilidade da seleção MDI intra-fold ($\ge 99\%$).
-  - `features_selecionadas_fold10.csv` e `ranking_mdi_treino_fold10.csv`: 54 atributos selecionados no treino do Fold 10.
+  - `features_selecionadas_fold10.csv`: lista dos 54 atributos selecionados no treino do Fold 10.
+  - `ranking_mdi_treino_fold10.csv`: ranking completo dos 77 atributos, contendo a importância MDI individual, percentual e acumulada. Complementa os dados apresentados na Figura 2 e na Tabela 3 do TCC.
   - `cm_*.csv`: matrizes de confusão acumuladas (2.571.981 fluxos) para `StratifiedKFold` e `StratifiedGroupKFold`.
 - **`shap/`** — Relatórios da etapa `04_explicabilidade_shap.py`:
   - `ranking_shap_global_dt_auditado.csv` e `ranking_shap_global_rf_auditado.csv`: importância global pareada (1.200 fluxos balanceados) para Decision Tree e Random Forest.
